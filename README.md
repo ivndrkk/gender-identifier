@@ -44,4 +44,4 @@ The model is trained on a dataset of **200+ real and synthetic samples**. Unlike
 To compile the project into a single executable with its own icon and embedded data:
    ```bash
    python -m PyInstaller --onefile --name "GenderIdentifier" --icon="assets/icon.ico" --add-data "data.csv;." main.py
-`Note: Make sure data.csv and assets/icon.ico are in the project directory before building.`
+Note: Make sure data.csv and assets/icon.ico are in the project directory before building.
