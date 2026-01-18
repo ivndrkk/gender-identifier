@@ -36,3 +36,12 @@ The model is trained on a dataset of **200+ real and synthetic samples**. Unlike
 1. Install dependencies:
    ```bash
    pip install pandas scikit-learn
+2. Run the script:
+   ```bash
+   python main.py
+  
+### Build standalone EXE:
+To compile the project into a single executable with its own icon and embedded data:
+   ```bash
+   python -m PyInstaller --onefile --name "GenderIdentifier" --icon="assets/icon.ico" --add-data "data.csv;." main.py
+`Note: Make sure data.csv and assets/icon.ico are in the project directory before building.`
