@@ -39,7 +39,7 @@ def main():
             raise FileNotFoundError(f"Файл {csv_file} не найден!")
 
         df = pd.read_csv(csv_file)
-        X = df[['Hight', 'Weight', 'Shoe size']].values
+        X = df[['Height', 'Weight', 'Shoe size']].values
         y = df['Gender'].map({'M': 'male', 'F': 'female'}).values
         time.sleep(1)
         print(f" [{Colors.GREEN}DONE{Colors.END}] ({len(df)} samples)", flush=True)

@@ -1,4 +1,4 @@
-('C:\\Users\\ivand\\OneDrive\\Документы\\git\\gender_identifier\\build\\GenderIdentifier\\PYZ-00.pyz',
+('C:\\Users\\ivand\\OneDrive\\Документы\\git\\gender-identifier\\build\\GenderIdentifier\\PYZ-00.pyz',
  [('__future__', 'C:\\Python313\\Lib\\__future__.py', 'PYMODULE'),
   ('_aix_support', 'C:\\Python313\\Lib\\_aix_support.py', 'PYMODULE'),
   ('_colorize', 'C:\\Python313\\Lib\\_colorize.py', 'PYMODULE'),
